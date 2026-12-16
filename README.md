@@ -153,78 +153,58 @@ Repository: [NeptuneOS](https://github.com/kyroshixcorp-sudo/NeptuneOS)
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### KYROSHIX-Remastered
-
-Real-time AI experimentation for VRChat.
-
-**Core technologies and features:**
-
-- Voice processing.
-- Person and face tracking.
-- OSC integration.
-- Real-time interaction.
-
-`AI` `PYTHON` `OSC`
-
-[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/KYROSHIX-Remastered)
-
+      <h3>KYROSHIX-Remastered</h3>
+      <p>Real-time AI experimentation for VRChat.</p>
+      <strong>Core technologies and features:</strong>
+      <ul>
+        <li>Voice processing.</li>
+        <li>Person and face tracking.</li>
+        <li>OSC integration.</li>
+        <li>Real-time interaction.</li>
+      </ul>
+      <p><code>AI</code> <code>PYTHON</code> <code>OSC</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/KYROSHIX-Remastered">VIEW REPOSITORY →</a>
     </td>
     <td width="50%" valign="top">
-
-### NeptuneOS
-
-Experimental Windows NT personality for seL4.
-
-**Research focus:**
-
-- Microkernel architecture.
-- System abstractions.
-- Operating-system interfaces.
-- Compatibility engineering.
-
-`SYSTEMS` `seL4` `ARCHITECTURE`
-
-[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/NeptuneOS)
-
+      <h3>NeptuneOS</h3>
+      <p>Experimental Windows NT personality for seL4.</p>
+      <strong>Research focus:</strong>
+      <ul>
+        <li>Microkernel architecture.</li>
+        <li>System abstractions.</li>
+        <li>Operating-system interfaces.</li>
+        <li>Compatibility engineering.</li>
+      </ul>
+      <p><code>SYSTEMS</code> <code>seL4</code> <code>ARCHITECTURE</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/NeptuneOS">VIEW REPOSITORY →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### Vermilion-XTX-Experimental
-
-Experimental macOS graphics-driver research for AMD Radeon RX 7900 XTX.
-
-**Research focus:**
-
-- AMD RDNA 3.
-- Navi 31.
-- GPU compatibility.
-- Driver engineering.
-
-`AMD` `GPU` `DRIVERS`
-
-[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental)
-
+      <h3>Vermilion-XTX-Experimental</h3>
+      <p>Experimental macOS graphics-driver research for AMD Radeon RX 7900 XTX.</p>
+      <strong>Research focus:</strong>
+      <ul>
+        <li>AMD RDNA 3.</li>
+        <li>Navi 31.</li>
+        <li>GPU compatibility.</li>
+        <li>Driver engineering.</li>
+      </ul>
+      <p><code>AMD</code> <code>GPU</code> <code>DRIVERS</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental">VIEW REPOSITORY →</a>
     </td>
     <td width="50%" valign="top">
-
-### KYROSHIX-REEF
-
-Experimental macOS compatibility engineering through Reef.
-
-**Research focus:**
-
-- Framework integration.
-- Mach-O compatibility.
-- Runtime debugging.
-- System libraries.
-
-`C++` `LINUX` `MACOS`
-
-[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/reef-src)
-
+      <h3>KYROSHIX-REEF</h3>
+      <p>Experimental macOS compatibility engineering through Reef.</p>
+      <strong>Research focus:</strong>
+      <ul>
+        <li>Framework integration.</li>
+        <li>Mach-O compatibility.</li>
+        <li>Runtime debugging.</li>
+        <li>System libraries.</li>
+      </ul>
+      <p><code>C++</code> <code>LINUX</code> <code>MACOS</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/reef-src">VIEW REPOSITORY →</a>
     </td>
   </tr>
 </table>
