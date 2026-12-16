@@ -152,6 +152,24 @@ Repository: [NeptuneOS](https://github.com/kyroshixcorp-sudo/NeptuneOS)
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>Cutefish Toolkit</h3>
+      <p><strong>Featured Engineering Work · Wayland · Skia · GLES</strong></p>
+      <p>The UI toolkit of the Cutefish desktop: a Wayland client for cutefish-compositor, using Skia rendering on GLES with retained views, text layout, controls and frame-paced animation.</p>
+      <strong>Engineering focus:</strong>
+      <ul>
+        <li>Graphics rendering and UI infrastructure with Skia on GLES.</li>
+        <li>Wayland client integration and desktop toolkit behavior.</li>
+        <li>Retained views, text layout, controls and frame-paced animation.</li>
+        <li>Concurrency debugging in <code>IconLoader</code>; the related theme-race fix adds synchronization around <code>IconLoader::m_themes</code>.</li>
+      </ul>
+      <p><code>C++</code> <code>WAYLAND</code> <code>SKIA</code> <code>GLES</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/cutefish-toolkit">VIEW REPOSITORY →</a>
+      ·
+      <a href="https://github.com/kyroshixcorp-sudo/reef-src">RELATED REEF WORK →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>KYROSHIX-Remastered</h3>
       <p>Real-time AI experimentation for VRChat.</p>
