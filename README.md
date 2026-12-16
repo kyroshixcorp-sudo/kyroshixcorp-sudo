@@ -1,168 +1,295 @@
 # KYROSHIX
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1200&color=AAAAAA&center=true&vCenter=true&width=760&lines=Independent+Software+Developer;Operating+Systems+%26+Systems+Research;Hardware+%26+Software+Compatibility;Building+Beyond+Boundaries" alt="Independent software developer — operating systems, systems research and hardware compatibility" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1200&color=888888&center=true&vCenter=true&width=750&lines=Independent+Software+Engineer;Operating+Systems+%26+Kernel+Research;Hardware+%26+Software+Engineering;Exploring+the+Foundations+of+Computing" alt="Introduction" />
 </p>
 
 <p align="center">
-  <strong>INDEPENDENT SOFTWARE DEVELOPMENT</strong>
-  <br />
-  Operating Systems · Systems Engineering · Hardware Compatibility
+  <strong>INDEPENDENT SOFTWARE ENGINEERING</strong>
+  <br/>
+  Systems Architecture · Low-Level Development · Hardware Research
 </p>
 
 <p align="center">
   <a href="https://github.com/kyroshixcorp-sudo">
-    <img src="https://img.shields.io/badge/GitHub-242424?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://kyroshix.github.io">
-    <img src="https://img.shields.io/badge/Website-555555?style=flat-square&logo=googlechrome&logoColor=white" alt="Personal website" />
+    <img src="https://img.shields.io/badge/Website-181818?style=flat-square&logo=googlechrome&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Systems%20Engineering-777777?style=flat-square" alt="Systems engineering" />
+  <img src="https://img.shields.io/badge/Focus-Systems%20Engineering-555555?style=flat-square" />
 </p>
 
 ---
 
-## 01. ABOUT
+## 01. PROFILE
 
 ### Engineering beyond boundaries.
 
-I'm Kyroshix, an independent developer interested in the foundations of computing: operating systems, low-level software, hardware interfaces and cross-platform compatibility.
+I'm Kyroshix, an independent developer focused on operating systems, software architecture, hardware compatibility and low-level engineering.
 
-I work on experimental projects that explore how software behaves below its user interface — from runtime environments and system libraries to graphical toolkits, drivers and microkernel-based operating-system concepts.
+My interests lie in understanding how computing systems work beneath their interfaces — exploring the relationship between hardware, kernels, system libraries, runtime environments and applications.
 
-My approach is hands-on: investigate the behavior, isolate the problem, understand the underlying system and document the solution.
+I enjoy investigating unconventional software environments, studying system internals and developing experimental solutions to challenging compatibility problems.
+
+My approach combines technical research, experimentation, debugging and continuous development.
+
+**I believe that understanding the foundations of technology is the first step toward building something new.**
 
 ---
 
-## 02. ENGINEERING INTERESTS
+## 02. ENGINEERING DOMAINS
 
-| Area | Focus |
+Areas of research and development:
+
+<details open>
+<summary><strong>Operating Systems & System Architecture</strong></summary>
+
+- Operating system internals and architecture.
+- Kernel interfaces and system services.
+- Microkernel architecture and abstractions.
+- Runtime environments and system integration.
+- Cross-platform software compatibility.
+
+</details>
+
+<details open>
+<summary><strong>Low-Level Development & Driver Engineering</strong></summary>
+
+- C, C++ and Rust systems programming.
+- Hardware communication and interfaces.
+- Experimental graphics-driver development.
+- Memory management and system debugging.
+- GPU architecture and hardware compatibility.
+
+</details>
+
+<details>
+<summary><strong>Reverse Engineering & Software Compatibility</strong></summary>
+
+- Binary format investigation.
+- Mach-O and ELF analysis.
+- Dynamic linking and symbol resolution.
+- API and framework compatibility.
+- Debugging unconventional execution environments.
+
+</details>
+
+<details>
+<summary><strong>Artificial Intelligence & Real-Time Systems</strong></summary>
+
+- Real-time voice processing.
+- Computer vision and tracking.
+- Application integration.
+- OSC communication and automation.
+
+</details>
+
+---
+
+## 03. CURRENT RESEARCH
+
+A look at the engineering challenges and technologies I'm currently exploring.
+
+### 01 — KYROSHIX-REEF
+
+**macOS Software Compatibility · Linux · Runtime Engineering**
+
+Exploring macOS application compatibility through Reef in Linux-based environments.
+
+Research and development areas:
+
+- Framework implementation and integration.
+- Mach-O binary compatibility.
+- Runtime behavior and dynamic symbol resolution.
+- GSSAPI and system authentication interfaces.
+- System libraries and API compatibility.
+- Application debugging and reverse engineering.
+
+**Objective:** investigate and improve the ability to execute macOS software in an unconventional environment.
+
+Repository: [kyroshixcorp-sudo/reef-src](https://github.com/kyroshixcorp-sudo/reef-src)
+
+### 02 — Vermilion-XTX-Experimental
+
+**AMD RDNA 3 · Navi 31 · Graphics Driver Research**
+
+An experimental graphics-driver project targeting the AMD Radeon RX 7900 XTX.
+
+Research areas:
+
+- AMD Navi 31 architecture.
+- GPU hardware interfaces.
+- Graphics-driver compatibility.
+- macOS Tahoe experimentation.
+- Low-level graphics subsystem investigation.
+
+**Objective:** explore the technical foundations required for experimental AMD GPU support in macOS.
+
+Repository: [Vermilion-XTX-Experimental](https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental)
+
+### 03 — NeptuneOS
+
+**Operating Systems · Windows NT · seL4**
+
+An experimental project exploring a Windows NT personality for the seL4 microkernel.
+
+Research areas:
+
+- Microkernel architecture.
+- Operating-system abstractions.
+- System interfaces and compatibility.
+- Kernel-to-userspace interaction.
+- Windows NT-inspired system architecture.
+
+**Objective:** investigate the possibilities of building a different operating-system personality on top of seL4.
+
+Repository: [NeptuneOS](https://github.com/kyroshixcorp-sudo/NeptuneOS)
+
+---
+
+## 04. FEATURED PROJECTS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>KYROSHIX-Remastered</h3>
+      <p>Real-time AI experimentation for VRChat.</p>
+      <strong>Core technologies and features:</strong>
+      <ul>
+        <li>Voice processing.</li>
+        <li>Person and face tracking.</li>
+        <li>OSC integration.</li>
+        <li>Real-time interaction.</li>
+      </ul>
+      <p><code>AI</code> <code>PYTHON</code> <code>OSC</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/KYROSHIX-Remastered">VIEW REPOSITORY →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>NeptuneOS</h3>
+      <p>Experimental Windows NT personality for seL4.</p>
+      <strong>Research focus:</strong>
+      <ul>
+        <li>Microkernel architecture.</li>
+        <li>System abstractions.</li>
+        <li>Operating-system interfaces.</li>
+        <li>Compatibility engineering.</li>
+      </ul>
+      <p><code>SYSTEMS</code> <code>seL4</code> <code>ARCHITECTURE</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/NeptuneOS">VIEW REPOSITORY →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Vermilion-XTX-Experimental</h3>
+      <p>Experimental macOS graphics-driver research for AMD Radeon RX 7900 XTX.</p>
+      <strong>Research focus:</strong>
+      <ul>
+        <li>AMD RDNA 3.</li>
+        <li>Navi 31.</li>
+        <li>GPU compatibility.</li>
+        <li>Driver engineering.</li>
+      </ul>
+      <p><code>AMD</code> <code>GPU</code> <code>DRIVERS</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental">VIEW REPOSITORY →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>KYROSHIX-REEF</h3>
+      <p>Experimental macOS compatibility engineering through Reef.</p>
+      <strong>Research focus:</strong>
+      <ul>
+        <li>Framework integration.</li>
+        <li>Mach-O compatibility.</li>
+        <li>Runtime debugging.</li>
+        <li>System libraries.</li>
+      </ul>
+      <p><code>C++</code> <code>LINUX</code> <code>MACOS</code></p>
+      <a href="https://github.com/kyroshixcorp-sudo/reef-src">VIEW REPOSITORY →</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 05. TECHNOLOGY STACK
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,js,ts,bash&theme=dark" alt="Programming languages" />
+</p>
+
+### Operating Systems & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows,apple&theme=dark" alt="Operating systems" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,cmake,vscode&theme=dark" alt="Development tools" />
+</p>
+
+### Additional Technologies
+
+| Category | Technologies |
 |---|---|
-| **Operating Systems** | System architecture, kernel interfaces, microkernels and runtime environments |
-| **Systems Development** | C, C++, Rust, system libraries, debugging and build systems |
-| **Compatibility Engineering** | Framework integration, APIs, binary formats and cross-platform execution |
-| **Graphics & Hardware** | GPU architecture, graphics stacks, driver research and hardware interfaces |
-| **Reverse Engineering** | Binary analysis, dynamic linking, symbol resolution and runtime investigation |
-| **AI & Real-Time Applications** | Voice processing, computer vision, persistent memory and OSC integration |
+| Debugging | GDB, LLVM |
+| Reverse Engineering | Ghidra |
+| Virtualization | QEMU, KVM |
+| Binary Formats | Mach-O, ELF |
+| Build Systems | CMake |
+| Communication | OSC |
+| Version Control | Git |
 
 ---
 
-## 03. SELECTED ENGINEERING PROJECTS
-
-The projects below represent the areas I currently spend time exploring: software compatibility, graphical systems, GPU research, real-time applications and operating-system architecture.
-
-### KYROSHIX-REEF
-<sub>SOFTWARE COMPATIBILITY · RUNTIME INVESTIGATION · CUTEFISH OS</sub>
-
-Shims and scripts for running macOS applications on Cutefish OS through Reef.
-
-A central debugging effort documented in this repository concerns a race condition in the Cutefish Toolkit's icon theme handling. The fix adds synchronization around the theme collection to prevent concurrent access from corrupting the heap — a problem identified while investigating Vivaldi startup crashes.
-
-**Focus:** runtime behavior, framework integration, concurrency debugging and compatibility.
-
-[Repository ↗](https://github.com/kyroshixcorp-sudo/reef-src) · [Related toolkit ↗](https://github.com/kyroshixcorp-sudo/cutefish-toolkit)
-
-### Cutefish Toolkit
-<sub>WAYLAND · SKIA · GLES · UI INFRASTRUCTURE</sub>
-
-A graphical toolkit for the Cutefish desktop and its Wayland compositor. It uses Skia rendering on GLES and provides retained views, text layout, controls and frame-paced animation.
-
-My work around this codebase includes investigating and fixing toolkit behavior that affects application stability in the Reef environment.
-
-**Focus:** graphical infrastructure, rendering, concurrency and desktop integration.
-
-[Repository ↗](https://github.com/kyroshixcorp-sudo/cutefish-toolkit)
-
-### Vermilion-XTX-Experimental
-<sub>AMD RDNA 3 · NAVI 31 · GRAPHICS DRIVER RESEARCH</sub>
-
-An experimental, noncommercial macOS graphics-acceleration project targeting the AMD Radeon RX 7900 XTX.
-
-The work explores GPU configuration, the 24 GB VRAM layout, initialization and recovery behavior, security hardening and driver stability.
-
-**Development status:** experimental. The project documents offline compilation and regression checks; physical RX 7900 XTX validation and a supported end-user installation package are not yet available.
-
-[Repository ↗](https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental)
-
-### KYROSHIX-Remastered
-<sub>REAL-TIME AI · VRCHAT · ROCm · DOCKER</sub>
-
-A VRChat-oriented AI application with voice interaction, player and face tracking, OSC integration and a control WebUI.
-
-The repository documents a Python-based bot, a Node.js messaging service, persistent SQLite memory, local retrieval components and an AMD ROCm/PyTorch execution environment.
-
-**Focus:** real-time interaction, AI integration, persistent application state and GPU-enabled deployment.
-
-[Repository ↗](https://github.com/kyroshixcorp-sudo/KYROSHIX-Remastered)
-
-### NeptuneOS
-<sub>OPERATING SYSTEM CONCEPTS · WINDOWS NT · seL4</sub>
-
-An experimental project exploring a Windows NT personality on top of the seL4 microkernel.
-
-The concept is centered on operating-system abstractions, system interfaces and the architectural work involved in bringing a different system personality to a microkernel environment.
-
-[Repository ↗](https://github.com/kyroshixcorp-sudo/NeptuneOS)
-
----
-
-## 04. TECHNOLOGY STACK
-
-**Programming languages**
-
-<p>
-  <img src="https://img.shields.io/badge/C-303030?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-303030?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-303030?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-303030?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-303030?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-303030?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Shell-303030?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
-</p>
-
-**Platforms and systems**
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-303030?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/macOS-303030?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
-  <img src="https://img.shields.io/badge/Windows-303030?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Wayland-303030?style=flat-square&logo=wayland&logoColor=white" alt="Wayland" />
-</p>
-
-**Tools and technologies**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-303030?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/CMake-303030?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
-  <img src="https://img.shields.io/badge/Docker-303030?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/LLVM-303030?style=flat-square&logo=llvm&logoColor=white" alt="LLVM" />
-</p>
-
-Additional tools: GDB · Ghidra · QEMU/KVM · Skia · GLES · ROCm · Mach-O · ELF · OSC
-
----
-
-## 05. GITHUB ACTIVITY
+## 06. GITHUB ANALYTICS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kyroshixcorp-sudo&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=0D1117&title_color=FFFFFF&icon_color=AAAAAA&text_color=C9D1D9" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyroshixcorp-sudo&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" height="165" alt="Most used programming languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kyroshixcorp-sudo&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github#gh-dark-mode-only" height="165" alt="GitHub statistics dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyroshixcorp-sudo&layout=compact&hide_border=true#gh-dark-mode-only" height="165" alt="Most used languages dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kyroshixcorp-sudo&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=default#gh-light-mode-only" height="165" alt="GitHub statistics light" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyroshixcorp-sudo&layout=compact&hide_border=true&theme=default#gh-light-mode-only" height="165" alt="Most used languages light" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kyroshixcorp-sudo&hide_border=true&theme=dark#gh-dark-mode-only" width="90%" alt="GitHub streak dark" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kyroshixcorp-sudo&hide_border=true&theme=default#gh-light-mode-only" width="90%" alt="GitHub streak light" />
 </p>
 
 ---
 
-## 06. CONNECT
+## 07. DEVELOPMENT PHILOSOPHY
 
-I'm interested in operating systems, compatibility layers, graphics infrastructure and experimental software.
+> Technology becomes more interesting when we stop accepting its limitations as permanent boundaries.
 
-Explore the repositories to follow the development process, technical investigations and ongoing experiments.
+I value:
+
+- **Understanding:** investigating how systems operate internally.
+- **Experimentation:** exploring unconventional approaches to engineering.
+- **Precision:** building solutions through technical analysis and testing.
+- **Compatibility:** making different technologies work together.
+- **Innovation:** turning research and ideas into functional projects.
+
+---
+
+## 08. CONNECT
+
+Interested in operating systems, systems programming, hardware engineering or experimental software?
+
+Explore my repositories and follow my ongoing projects.
 
 <p align="center">
   <a href="https://github.com/kyroshixcorp-sudo">
-    <img src="https://img.shields.io/badge/EXPLORE%20GITHUB-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" />
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181818?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://kyroshix.github.io">
-    <img src="https://img.shields.io/badge/PERSONAL%20WEBSITE-555555?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website" />
+    <img src="https://img.shields.io/badge/VISIT%20MY%20WEBSITE-555555?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
@@ -170,8 +297,8 @@ Explore the repositories to follow the development process, technical investigat
 
 <p align="center">
   <strong>KYROSHIX</strong>
-  <br />
-  <sub>Independent Software Development · Systems Research · Engineering</sub>
-  <br /><br />
+  <br/>
+  <sub>Independent Software Engineering · Research · Development</sub>
+  <br/><br/>
   <em>"A melhor forma de prever o futuro é construí-lo."</em>
 </p>
