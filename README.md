@@ -1,16 +1,324 @@
-## Hi there 👋
+# KYROSHIX
 
-<!--
-**kyroshixcorp-sudo/kyroshixcorp-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1200&color=888888&center=true&vCenter=true&width=750&lines=Independent+Software+Engineer;Operating+Systems+%26+Kernel+Research;Hardware+%26+Software+Engineering;Exploring+the+Foundations+of+Computing" alt="Introduction" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>INDEPENDENT SOFTWARE ENGINEERING</strong>
+  <br/>
+  Systems Architecture · Low-Level Development · Hardware Research
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/kyroshixcorp-sudo">
+    <img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://kyroshix.github.io">
+    <img src="https://img.shields.io/badge/Website-181818?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Systems%20Engineering-555555?style=flat-square" />
+</p>
+
+---
+
+## 01. PROFILE
+
+### Engineering beyond boundaries.
+
+I'm Kyroshix, an independent developer focused on operating systems, software architecture, hardware compatibility and low-level engineering.
+
+My interests lie in understanding how computing systems work beneath their interfaces — exploring the relationship between hardware, kernels, system libraries, runtime environments and applications.
+
+I enjoy investigating unconventional software environments, studying system internals and developing experimental solutions to challenging compatibility problems.
+
+My approach combines technical research, experimentation, debugging and continuous development.
+
+**I believe that understanding the foundations of technology is the first step toward building something new.**
+
+---
+
+## 02. ENGINEERING DOMAINS
+
+Areas of research and development:
+
+<details open>
+<summary><strong>Operating Systems & System Architecture</strong></summary>
+
+- Operating system internals and architecture.
+- Kernel interfaces and system services.
+- Microkernel architecture and abstractions.
+- Runtime environments and system integration.
+- Cross-platform software compatibility.
+
+</details>
+
+<details open>
+<summary><strong>Low-Level Development & Driver Engineering</strong></summary>
+
+- C, C++ and Rust systems programming.
+- Hardware communication and interfaces.
+- Experimental graphics-driver development.
+- Memory management and system debugging.
+- GPU architecture and hardware compatibility.
+
+</details>
+
+<details>
+<summary><strong>Reverse Engineering & Software Compatibility</strong></summary>
+
+- Binary format investigation.
+- Mach-O and ELF analysis.
+- Dynamic linking and symbol resolution.
+- API and framework compatibility.
+- Debugging unconventional execution environments.
+
+</details>
+
+<details>
+<summary><strong>Artificial Intelligence & Real-Time Systems</strong></summary>
+
+- Real-time voice processing.
+- Computer vision and tracking.
+- Application integration.
+- OSC communication and automation.
+
+</details>
+
+---
+
+## 03. CURRENT RESEARCH
+
+A look at the engineering challenges and technologies I'm currently exploring.
+
+### 01 — KYROSHIX-REEF
+
+**macOS Software Compatibility · Linux · Runtime Engineering**
+
+Exploring macOS application compatibility through Reef in Linux-based environments.
+
+Research and development areas:
+
+- Framework implementation and integration.
+- Mach-O binary compatibility.
+- Runtime behavior and dynamic symbol resolution.
+- GSSAPI and system authentication interfaces.
+- System libraries and API compatibility.
+- Application debugging and reverse engineering.
+
+**Objective:** investigate and improve the ability to execute macOS software in an unconventional environment.
+
+Repository: [kyroshixcorp-sudo/reef-src](https://github.com/kyroshixcorp-sudo/reef-src)
+
+### 02 — Vermilion-XTX-Experimental
+
+**AMD RDNA 3 · Navi 31 · Graphics Driver Research**
+
+An experimental graphics-driver project targeting the AMD Radeon RX 7900 XTX.
+
+Research areas:
+
+- AMD Navi 31 architecture.
+- GPU hardware interfaces.
+- Graphics-driver compatibility.
+- macOS Tahoe experimentation.
+- Low-level graphics subsystem investigation.
+
+**Objective:** explore the technical foundations required for experimental AMD GPU support in macOS.
+
+Repository: [Vermilion-XTX-Experimental](https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental)
+
+### 03 — NeptuneOS
+
+**Operating Systems · Windows NT · seL4**
+
+An experimental project exploring a Windows NT personality for the seL4 microkernel.
+
+Research areas:
+
+- Microkernel architecture.
+- Operating-system abstractions.
+- System interfaces and compatibility.
+- Kernel-to-userspace interaction.
+- Windows NT-inspired system architecture.
+
+**Objective:** investigate the possibilities of building a different operating-system personality on top of seL4.
+
+Repository: [NeptuneOS](https://github.com/kyroshixcorp-sudo/NeptuneOS)
+
+---
+
+## 04. FEATURED PROJECTS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### KYROSHIX-Remastered
+
+Real-time AI experimentation for VRChat.
+
+**Core technologies and features:**
+
+- Voice processing.
+- Person and face tracking.
+- OSC integration.
+- Real-time interaction.
+
+`AI` `PYTHON` `OSC`
+
+[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/KYROSHIX-Remastered)
+
+    </td>
+    <td width="50%" valign="top">
+
+### NeptuneOS
+
+Experimental Windows NT personality for seL4.
+
+**Research focus:**
+
+- Microkernel architecture.
+- System abstractions.
+- Operating-system interfaces.
+- Compatibility engineering.
+
+`SYSTEMS` `seL4` `ARCHITECTURE`
+
+[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/NeptuneOS)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### Vermilion-XTX-Experimental
+
+Experimental macOS graphics-driver research for AMD Radeon RX 7900 XTX.
+
+**Research focus:**
+
+- AMD RDNA 3.
+- Navi 31.
+- GPU compatibility.
+- Driver engineering.
+
+`AMD` `GPU` `DRIVERS`
+
+[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/Vermilion-XTX-Experimental)
+
+    </td>
+    <td width="50%" valign="top">
+
+### KYROSHIX-REEF
+
+Experimental macOS compatibility engineering through Reef.
+
+**Research focus:**
+
+- Framework integration.
+- Mach-O compatibility.
+- Runtime debugging.
+- System libraries.
+
+`C++` `LINUX` `MACOS`
+
+[VIEW REPOSITORY →](https://github.com/kyroshixcorp-sudo/reef-src)
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## 05. TECHNOLOGY STACK
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,js,ts,bash&theme=dark" alt="Programming languages" />
+</p>
+
+### Operating Systems & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows,apple&theme=dark" alt="Operating systems" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,cmake,vscode&theme=dark" alt="Development tools" />
+</p>
+
+### Additional Technologies
+
+| Category | Technologies |
+|---|---|
+| Debugging | GDB, LLVM |
+| Reverse Engineering | Ghidra |
+| Virtualization | QEMU, KVM |
+| Binary Formats | Mach-O, ELF |
+| Build Systems | CMake |
+| Communication | OSC |
+| Version Control | Git |
+
+---
+
+## 06. GITHUB ANALYTICS
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kyroshixcorp-sudo&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github#gh-dark-mode-only" height="165" alt="GitHub statistics dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyroshixcorp-sudo&layout=compact&hide_border=true#gh-dark-mode-only" height="165" alt="Most used languages dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kyroshixcorp-sudo&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=default#gh-light-mode-only" height="165" alt="GitHub statistics light" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyroshixcorp-sudo&layout=compact&hide_border=true&theme=default#gh-light-mode-only" height="165" alt="Most used languages light" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kyroshixcorp-sudo&hide_border=true&theme=dark#gh-dark-mode-only" width="90%" alt="GitHub streak dark" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kyroshixcorp-sudo&hide_border=true&theme=default#gh-light-mode-only" width="90%" alt="GitHub streak light" />
+</p>
+
+---
+
+## 07. DEVELOPMENT PHILOSOPHY
+
+> Technology becomes more interesting when we stop accepting its limitations as permanent boundaries.
+
+I value:
+
+- **Understanding:** investigating how systems operate internally.
+- **Experimentation:** exploring unconventional approaches to engineering.
+- **Precision:** building solutions through technical analysis and testing.
+- **Compatibility:** making different technologies work together.
+- **Innovation:** turning research and ideas into functional projects.
+
+---
+
+## 08. CONNECT
+
+Interested in operating systems, systems programming, hardware engineering or experimental software?
+
+Explore my repositories and follow my ongoing projects.
+
+<p align="center">
+  <a href="https://github.com/kyroshixcorp-sudo">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181818?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://kyroshix.github.io">
+    <img src="https://img.shields.io/badge/VISIT%20MY%20WEBSITE-555555?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>KYROSHIX</strong>
+  <br/>
+  <sub>Independent Software Engineering · Research · Development</sub>
+  <br/><br/>
+  <em>"A melhor forma de prever o futuro é construí-lo."</em>
+</p>
