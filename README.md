@@ -1,7 +1,7 @@
 # KYROSHIX
 
 <p align="center">
-  <img src="./assets/kyroshix-header.svg" width="100%" alt="KYROSHIX — Independent Software Engineering" />
+  <img src="./assets/banner-anim.svg" width="100%" alt="KYROSHIX — Animated Engineering Banner" />
 </p>
 
 <p align="center">
