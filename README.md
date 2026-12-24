@@ -1,6 +1,10 @@
 # KYROSHIX
 
 <p align="center">
+  <img src="./assets/kyroshix-header.svg" width="100%" alt="KYROSHIX — Independent Software Engineering" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1200&color=888888&center=true&vCenter=true&width=750&lines=Independent+Software+Engineer;Operating+Systems+%26+Kernel+Research;Hardware+%26+Software+Engineering;Exploring+the+Foundations+of+Computing" alt="Introduction" />
 </p>
 
@@ -343,4 +347,32 @@ Explore my repositories and follow my ongoing projects.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kyroshixcorp-sudo&label=Profile%20visitors&color=555555&style=for-the-badge" alt="Profile visitors" />
+</p>
+
+---
+
+## 10. NOW
+
+```yaml
+currently_building: experimental GPU drivers and local AI infrastructure
+currently_researching: macOS compatibility and AMD Navi 31 graphics
+currently_learning: kernel internals and low-level systems architecture
+currently_exploring: Vulkan, Linux and cross-platform runtimes
+open_to: open-source collaboration and systems engineering
+```
+
+---
+
+## 11. TECH STACK
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=800&lines=C%2B%2B+%C2%B7+Rust+%C2%B7+Python+%C2%B7+Bash;Linux+%C2%B7+Vulkan+%C2%B7+AMDGPU+%C2%B7+GPU+Computing;QEMU+%C2%B7+KVM+%C2%B7+LLVM+%C2%B7+CMake;Local+AI+%C2%B7+LLMs+%C2%B7+Open+Source" alt="Technology stack" />
+</p>
+
+---
+
+## 12. PROFILE VISITORS
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kyroshixcorp-sudo&label=PROFILE%20VISITORS&color=555555&style=for-the-badge" alt="Profile visitors" />
 </p>
