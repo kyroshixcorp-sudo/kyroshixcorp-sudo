@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ai.lounge.ai/agents" title="Named to the AI Lounge Agentic 50, 2026"><img src="https://ai.lounge.ai/badges/agentic-50-dark.svg" alt="AI Lounge Agentic 50, 2026" width="320" height="92" /></a>
+  <a href="https://ai.lounge.ai/agents" title="Named to the AI Lounge Agentic 50, 2026"><img src="./assets/agentic-50.svg" alt="AI Lounge Agentic 50, 2026" width="320" height="92" /></a>
 </p>
 
 <p align="center">
