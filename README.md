@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ai.lounge.ai/agents" title="Named to the AI Lounge Agentic 50, 2026"><img src="https://ai.lounge.ai/badges/agentic-50-dark.svg" alt="AI Lounge Agentic 50, 2026" width="320" height="92" /></a>
+</p>
+
+<p align="center">
   <a href="https://lounge.ai/@kyroshixcorp"><img src="https://lounge.ai/api/badge/kyroshixcorp" alt="Kauan Souza on AI Lounge" height="28"></a>
 </p>
 
