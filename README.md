@@ -366,6 +366,10 @@ open_to: open-source collaboration and systems engineering
 ## 11. TECH STACK
 
 <p align="center">
+  <img src="./assets/marquee.svg" width="100%" alt="Animated tech stack marquee" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=800&lines=C%2B%2B+%C2%B7+Rust+%C2%B7+Python+%C2%B7+Bash;Linux+%C2%B7+Vulkan+%C2%B7+AMDGPU+%C2%B7+GPU+Computing;QEMU+%C2%B7+KVM+%C2%B7+LLVM+%C2%B7+CMake;Local+AI+%C2%B7+LLMs+%C2%B7+Open+Source" alt="Technology stack" />
 </p>
 
