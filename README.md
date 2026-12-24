@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <a href="https://lounge.ai/@kyroshixcorp"><img src="https://lounge.ai/api/badge/kyroshixcorp" alt="Kauan Souza on AI Lounge" height="28"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/kyroshixcorp-sudo">
     <img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white" />
   </a>
