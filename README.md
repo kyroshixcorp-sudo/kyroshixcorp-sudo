@@ -365,11 +365,7 @@ Explore my repositories and follow my ongoing projects.
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kyroshixcorp-sudo&theme=github-compact&hide_border=true" width="95%" alt="GitHub contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kyroshixcorp-sudo&label=Profile%20visitors&color=555555&style=for-the-badge" alt="Profile visitors" />
+  <a href="https://github.com/kyroshixcorp-sudo"><img src="https://ghchart.rshah.org/555555/kyroshixcorp-sudo" width="95%" alt="GitHub contribution calendar" /></a>
 </p>
 
 ---
