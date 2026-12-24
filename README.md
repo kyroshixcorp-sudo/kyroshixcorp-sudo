@@ -30,6 +30,18 @@
 
 ---
 
+## 🚀 About Me
+
+I'm **Kauan Souza (KYROSHIX)**, an independent developer focused on **systems engineering, GPU technologies, and local AI**.
+
+I enjoy exploring the foundations of computing, from operating systems and kernel internals to graphics drivers, runtime compatibility, and open-source infrastructure.
+
+My current work includes **Vermilion-XTX**, AMDGPU research, and local LLM environments. I approach these projects through hands-on experimentation, technical research, and continuous learning.
+
+My goal is to build powerful, accessible technologies that run locally and give users greater control over their hardware and software.
+
+---
+
 ## 01. PROFILE
 
 ### Engineering beyond boundaries.
