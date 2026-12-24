@@ -324,3 +324,23 @@ Explore my repositories and follow my ongoing projects.
   <br/><br/>
   <em>"A melhor forma de prever o futuro é construí-lo."</em>
 </p>
+
+---
+
+## 09. BUILDER DASHBOARD
+
+<p align="center">
+  <a href="https://github.com/kyroshixcorp-sudo?tab=followers"><img src="https://img.shields.io/github/followers/kyroshixcorp-sudo?style=for-the-badge&labelColor=181818&color=888888&logo=github&logoColor=white" alt="Followers" /></a>
+  <a href="https://github.com/kyroshixcorp-sudo?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-555555?style=for-the-badge&labelColor=181818&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://lounge.ai/@kyroshixcorp"><img src="https://img.shields.io/badge/Community-AI%20Lounge-555555?style=for-the-badge&labelColor=181818" alt="AI Lounge" /></a>
+</p>
+
+### Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kyroshixcorp-sudo&theme=github-compact&hide_border=true" width="95%" alt="GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kyroshixcorp-sudo&label=Profile%20visitors&color=555555&style=for-the-badge" alt="Profile visitors" />
+</p>
